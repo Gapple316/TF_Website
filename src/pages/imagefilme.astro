@@ -49,7 +49,7 @@ const gridCards = await Promise.all(
 		<p class="font-mono text-xs tracking-widest text-ink-muted">
 			{projects.length === 1 ? "1 PROJEKT" : `${projects.length} PROJEKTE`}
 		</p>
-		<div class="mt-8 grid gap-8 md:grid-cols-2">
+		<div class="mt-8 grid gap-6 sm:grid-cols-2 md:gap-8">
 			{
 				gridCards.map(({ project, thumbnailUrl }) => (
 					<VideoCard
