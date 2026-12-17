@@ -2,6 +2,7 @@
 title: 'Österreichs bestes Kebab kommt aus Salzburg'
 category: news
 client: RTS Regional TV Salzburg
+videoUrl: 'https://youtu.be/wYwsUbgUyk0'
 thumbnail: /uploads/thumbs/kebab-kolo.jpg
 date: 2026-12-14
 year: 2026

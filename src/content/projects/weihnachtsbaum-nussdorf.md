@@ -2,6 +2,7 @@
 title: 'Christbaumkauf: Drei Tage vor Vollmond'
 category: news
 client: RTS Regional TV Salzburg
+videoUrl: 'https://youtu.be/bwxYU3MUomM'
 thumbnail: /uploads/thumbs/weihnachtsbaum-nussdorf.jpg
 date: 2026-11-25
 year: 2026
