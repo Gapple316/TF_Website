@@ -3,7 +3,7 @@ title: 'Krampus brennt: Urteil am Landesgericht Salzburg'
 category: news
 client: RTS Regional TV Salzburg
 videoUrl: 'https://youtu.be/SOKfAUHgZPE'
-thumbnail: /uploads/stills/krampus-landesgericht.jpg
+thumbnail: /uploads/thumbs/krampus-gerichtsgang.jpg
 date: 2026-11-20
 year: 2026
 duration: '02:46'
